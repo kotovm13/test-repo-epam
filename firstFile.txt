@@ -1,9 +1,9 @@
-first line 1
-first line 2
+git_1 step 7 updated line 1
+git_1 step 7 updated line 2
 first line 3
 first line 4
-first line 5
-first line 6
+git_1 step 8 updated line 5
+git_1 step 8 updated line 6
 first line 7
 first line 8
 first line 9
