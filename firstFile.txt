@@ -1,5 +1,5 @@
-first line 1
-first line 2
+git_1 step 7 updated line 1
+git_1 step 7 updated line 2
 first line 3
 first line 4
 first line 5
