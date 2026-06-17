@@ -4,7 +4,7 @@ first line 3
 first line 4
 git_1 step 8 updated line 5
 git_1 step 8 updated line 6
-first line 7
-first line 8
+folder2 step 18 updated line 7
+folder2 step 18 updated line 8
 first line 9
 first line 10
